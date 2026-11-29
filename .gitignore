@@ -1,0 +1,11 @@
+# Large downloaded source archives are kept locally and not stored in Git.
+*.zip
+*.7z
+*.rar
+__pycache__/
+*.py[cod]
+
+# Original datasets stay local and are never committed.
+cases/case-1-anomaly-detection/students.csv
+cases/case-2-process-discovery/students.csv
+cases/case-3-product-hypotheses/data/raw/db.zip

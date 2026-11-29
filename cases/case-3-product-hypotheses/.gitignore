@@ -1,0 +1,4 @@
+# Large source archives are kept locally and are not stored in Git.
+data/raw/*.zip
+data/processed/logs.zip.tmp
+data/processed/client.zip.tmp
